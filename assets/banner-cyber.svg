@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" fill="none">
+  <defs>
+    <linearGradient id="cyber-bg" x1="0" y1="0" x2="880" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="48%" stop-color="#0B1126"/>
+      <stop offset="100%" stop-color="#131032"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.18" cy="0.2" r="0.55">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.86" cy="0.82" r="0.5">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow3" cx="0.55" cy="0.1" r="0.45">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cyber-title" x1="0" y1="0" x2="520" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="45%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="border-grad" x1="0" y1="0" x2="880" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.55"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#334155" opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <rect width="880" height="220" rx="16" fill="url(#cyber-bg)"/>
+  <rect width="880" height="220" rx="16" fill="url(#glow1)"/>
+  <rect width="880" height="220" rx="16" fill="url(#glow2)"/>
+  <rect width="880" height="220" rx="16" fill="url(#glow3)"/>
+  <rect width="880" height="220" rx="16" fill="url(#dots)"/>
+  <rect x="0.75" y="0.75" width="878.5" height="218.5" rx="15.25" stroke="url(#border-grad)" stroke-width="1.2"/>
+
+  <!-- Terminal top bar -->
+  <circle cx="34" cy="28" r="5" fill="#F43F5E"/>
+  <circle cx="52" cy="28" r="5" fill="#F59E0B"/>
+  <circle cx="70" cy="28" r="5" fill="#10B981"/>
+  <text x="90" y="32" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" fill="#64748B">payalt2006@github ~ % whoami --verbose</text>
+  <line x1="20" y1="46" x2="860" y2="46" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Right mini code card -->
+  <g transform="translate(558, 66)">
+    <rect width="286" height="128" rx="10" fill="#0B1224" fill-opacity="0.88" stroke="#334155"/>
+    <text x="16" y="26" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" fill="#94A3B8"><tspan fill="#C084FC">const</tspan> <tspan fill="#38BDF8">engineer</tspan> = {</text>
+    <text x="28" y="48" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" fill="#E2E8F0">institute: <tspan fill="#86EFAC">"IIT Jodhpur"</tspan>,</text>
+    <text x="28" y="68" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" fill="#E2E8F0">focus: <tspan fill="#86EFAC">"AI/ML · Systems · Web"</tspan>,</text>
+    <text x="28" y="88" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" fill="#E2E8F0">builds: <tspan fill="#FBBF24">20</tspan>, <tspan fill="#64748B">// public repos</tspan></text>
+    <text x="28" y="108" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" fill="#E2E8F0">contribs: <tspan fill="#38BDF8">1030</tspan>, <tspan fill="#64748B">// past 12m</tspan></text>
+    <text x="16" y="122" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" fill="#94A3B8">};</text>
+  </g>
+
+  <!-- Main hero copy -->
+  <text x="38" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="url(#cyber-title)" letter-spacing="-1">Payal</text>
+  <rect x="164" y="68" width="128" height="26" rx="13" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.5"/>
+  <circle cx="180" cy="81" r="3.5" fill="#10B981">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="191" y="85" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" fill="#6EE7B7">@payalt2006</text>
+
+  <text x="38" y="130" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#E2E8F0">Building AI Systems, Causal ML Pipelines &amp; Full-Stack Apps</text>
+  <text x="38" y="156" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" fill="#94A3B8">IIT Jodhpur  ·  Python  ·  TypeScript  ·  FastAPI  ·  LangChain  ·  Next.js</text>
+
+  <!-- Accent pill row -->
+  <g transform="translate(38, 174)">
+    <rect width="124" height="24" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.5"/>
+    <text x="62" y="16" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#7DD3FC">1,030 contribs/yr</text>
+
+    <rect x="134" width="114" height="24" rx="6" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.5"/>
+    <text x="191" y="16" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#D8B4FE">20 original repos</text>
+
+    <rect x="258" width="108" height="24" rx="6" fill="#0F172A" stroke="#10B981" stroke-opacity="0.5"/>
+    <text x="312" y="16" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#6EE7B7">IIT Jodhpur</text>
+  </g>
+</svg>
